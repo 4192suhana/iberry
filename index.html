@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grind Landing</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['"Instrument Serif"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-[#FAF7F2] text-[#2B1810] font-sans antialiased pt-20">
+    <!-- Sticky Nav -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-[#FAF7F2]/90 backdrop-blur-md border-b border-[#2B1810]/10">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-serif text-3xl tracking-tight">Grind.</a>
+            
+            <div class="hidden md:flex items-center gap-8 font-medium">
+                <a href="#about" class="hover:text-[#D4763E] transition-colors">About</a>
+                <a href="#menu" class="hover:text-[#D4763E] transition-colors">Menu</a>
+                <a href="#visit" class="hover:text-[#D4763E] transition-colors">Visit</a>
+            </div>
+            
+            <button class="md:hidden p-2 text-[#2B1810] focus:outline-none" aria-label="Toggle menu" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-[#FAF7F2] border-b border-[#2B1810]/10 px-6 py-4 shadow-lg">
+            <div class="flex flex-col gap-4 font-medium">
+                <a href="#about" class="block hover:text-[#D4763E] transition-colors" onclick="document.getElementById('mobile-menu').classList.add('hidden')">About</a>
+                <a href="#menu" class="block hover:text-[#D4763E] transition-colors" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Menu</a>
+                <a href="#visit" class="block hover:text-[#D4763E] transition-colors" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Visit</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-6">
+        <!-- Hero Section -->
+        <section class="min-h-[calc(100vh-5rem)] flex flex-col justify-center py-20">
+            <div class="max-w-3xl">
+                <p class="text-sm md:text-base font-semibold tracking-widest uppercase mb-8 text-[#2B1810]/60">
+                    A coffee shop for people who care about details.
+                </p>
+                <h1 class="font-serif text-7xl sm:text-8xl md:text-9xl lg:text-[11rem] leading-none tracking-tight mb-8">
+                    Grind.
+                </h1>
+                <p class="text-2xl md:text-3xl font-light leading-snug mb-12 text-[#2B1810]/80 max-w-xl">
+                    Single-origin coffee. Considered interiors. Free wifi that actually works.
+                </p>
+                <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6 md:gap-8">
+                    <a href="#visit" class="bg-[#D4763E] hover:bg-[#be6734] text-white transition-colors duration-300 rounded-full px-8 py-4 font-medium text-lg">
+                        Find us
+                    </a>
+                    <a href="#menu" class="text-[#2B1810] hover:text-[#D4763E] transition-colors duration-300 font-medium text-lg underline underline-offset-8 decoration-1 decoration-[#2B1810]/30 hover:decoration-[#D4763E]">
+                        See the menu
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
+                <div>
+                    <h2 class="font-serif text-5xl mb-8">Why Grind</h2>
+                    <p class="text-lg leading-relaxed text-[#2B1810]/80">
+                        We believe that great coffee is just the beginning. Our philosophy centers on sourcing the finest single-origin beans ethically, roasting them with care, and serving them in an environment designed for creativity. Whether you're here for a quick espresso or settling in for a long design session, every detail is considered to elevate your experience.
+                    </p>
+                </div>
+                <div class="bg-[#F0EBE1] p-8 md:p-12 rounded-2xl">
+                    <ul class="space-y-6 text-lg font-medium text-[#2B1810]/90">
+                        <li class="flex items-start">
+                            <span class="text-[#D4763E] mr-4 text-xl">•</span>
+                            <span>Ethically sourced, single-origin beans</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#D4763E] mr-4 text-xl">•</span>
+                            <span>Designed for long working sessions</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-[#D4763E] mr-4 text-xl">•</span>
+                            <span>Quiet hours, 2pm–5pm, Mon–Fri</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu" class="py-24">
+            <h2 class="font-serif text-5xl mb-16 text-center">The Menu</h2>
+            <div class="max-w-2xl mx-auto">
+                <ul class="space-y-6 text-xl">
+                    <li class="flex items-baseline">
+                        <span class="font-medium">Espresso</span>
+                        <div class="flex-grow mx-4 border-b-2 border-dotted border-[#2B1810]/20"></div>
+                        <span>₹180</span>
+                    </li>
+                    <li class="flex items-baseline">
+                        <span class="font-medium">Flat White</span>
+                        <div class="flex-grow mx-4 border-b-2 border-dotted border-[#2B1810]/20"></div>
+                        <span>₹220</span>
+                    </li>
+                    <li class="flex items-baseline">
+                        <span class="font-medium">Pour Over</span>
+                        <div class="flex-grow mx-4 border-b-2 border-dotted border-[#2B1810]/20"></div>
+                        <span>₹280</span>
+                    </li>
+                    <li class="flex items-baseline">
+                        <span class="font-medium">Cold Brew</span>
+                        <div class="flex-grow mx-4 border-b-2 border-dotted border-[#2B1810]/20"></div>
+                        <span>₹240</span>
+                    </li>
+                    <li class="flex items-baseline">
+                        <span class="font-medium">Matcha Latte</span>
+                        <div class="flex-grow mx-4 border-b-2 border-dotted border-[#2B1810]/20"></div>
+                        <span>₹260</span>
+                    </li>
+                    <li class="flex items-baseline">
+                        <span class="font-medium">Affogato</span>
+                        <div class="flex-grow mx-4 border-b-2 border-dotted border-[#2B1810]/20"></div>
+                        <span>₹320</span>
+                    </li>
+                </ul>
+                <p class="mt-12 text-center text-[#2B1810]/60 italic">
+                    Prices include GST. Beans change weekly.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="visit" class="py-24 border-t border-[#2B1810]/10">
+            <h2 class="font-serif text-5xl mb-8">Come find us</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+                <div>
+                    <p class="text-xl leading-relaxed text-[#2B1810]/80 mb-8 max-w-sm">
+                        12, Design District, 2nd Floor.<br>
+                        Open 8am–8pm, closed Wednesdays.
+                    </p>
+                    <div class="flex items-center gap-6 font-medium text-lg">
+                        <a href="#" class="text-[#2B1810] hover:text-[#D4763E] transition-colors underline underline-offset-4 decoration-1 decoration-[#2B1810]/30 hover:decoration-[#D4763E]">Instagram</a>
+                        <a href="#" class="text-[#2B1810] hover:text-[#D4763E] transition-colors underline underline-offset-4 decoration-1 decoration-[#2B1810]/30 hover:decoration-[#D4763E]">Are.na</a>
+                    </div>
+                </div>
+                <div class="bg-stone-200 aspect-video rounded-2xl flex items-center justify-center">
+                    <span class="text-stone-500 font-medium tracking-wide">Map</span>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
